@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://readme-typing-svg.herokuapp.com">
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00D1B2&center=true&vCenter=true&width=500&lines=Building+Scalable+Web+Apps;Frontend+Developer;Exploring+Full+Stack+Development;Always+Learning+New+Technologies" alt="Typing SVG" />
+    <img src="githubpp.png" />
   </a>
 </p>
 
