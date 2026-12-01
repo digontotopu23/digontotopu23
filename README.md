@@ -1,4 +1,4 @@
-# ✨ Hi, I'm Digonto Roy TOPU
+# ✨ Hi, I'm Digonto Roy Topu
 
 <img width="100%" src="https://github.com/user-attachments/assets/564ad534-b678-4569-8b39-6b27a20dbedc" alt="GitHub Profile Banner" />
 
